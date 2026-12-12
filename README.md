@@ -50,3 +50,25 @@ I'm interested in building intelligent systems and practical software solutions,
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 Visual Analytics of Mental Health Conversations
+**Master's Final-Year Project (PFE)**
+
+A research-oriented project exploring language patterns, repetition, and emotional dynamics in mental health conversations through NLP and visual analytics.
+
+**Key areas:**
+- Speech transcription and speaker diarization
+- Natural Language Processing (NLP)
+- Emotion analysis
+- Linguistic pattern and repetition tracking
+- Interactive data visualization
+
+**Technologies:** Python, FastAPI, Whisper, CamemBERT, Hugging Face Transformers, PostgreSQL, Next.js, Docker.
+
+**Focus:** Clinical decision support and conversation analysis, not automated diagnosis.
+
+**Status:** Academic research project.
