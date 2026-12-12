@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Nourhene 👋
 
-<!--
-**Bennourhene19/bennourhene19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Software Engineer
 
-Here are some ideas to get you started:
+Master's graduate in **Artificial Intelligence and Its Applications**, with a Bachelor's degree in **Information Systems and Software Engineering (ISIL)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building intelligent systems and practical software solutions, with a focus on:
+
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Natural Language Processing (NLP)
+- Backend Development
+- Software Engineering
+
+📍 Based in Algeria
