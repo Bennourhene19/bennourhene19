@@ -72,3 +72,12 @@ A research-oriented project exploring language patterns, repetition, and emotion
 **Focus:** Clinical decision support and conversation analysis, not automated diagnosis.
 
 **Status:** Academic research project.
+
+### 📱 Student Attendance Management Application
+**Academic Final-Year Project (PFE)**
+
+A mobile application developed to manage and track student attendance.
+
+**Technologies:** Dart, Flutter, SQLite.
+
+**Status:** Functional academic project, open to further improvements.
